@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Results for {{ username }}</title></head>
+<body>
+  <h2>Results for {{ username }}</h2>
+  <h3>Not following back (you follow them):</h3>
+  <ul>{% for u in not_following_back %}<li>{{ u }}</li>{% endfor %}</ul>
+  <h3>You don't follow back (they follow you):</h3>
+  <ul>{% for u in you_dont_follow_back %}<li>{{ u }}</li>{% endfor %}</ul>
+  <a href="{{ url_for('index') }}">Try again</a>
+</body>
+</html>
